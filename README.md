@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flashback is an AI‑enabled transformation partner that helps organisations redesign fragmented workflows into agent‑operated, human‑supervised systems. Their services focus on turning AI agents into operating leverage, offering consulting, implementation, and ongoing support to embed intelligent agents across business processes. The company emphasizes responsible AI, human oversight, and scalable infrastructure to enable continuous improvement and reuse of agent‑based solutions.
+Flashback is an AI‑focused consultancy that helps organisations adopt agentic transformation through consulting, training and development services. It guides enterprises in building, governing and operating AI agents, offering expertise in agentic workflows, cloud operations and human‑supervised AI execution. The company emphasizes responsible AI, custom engagement scopes and future audit capabilities.
 
-**Areas:** Consulting · Training · Development · AI agents · Cloud services · Business intelligence
+**Areas:** Company · AI · Consulting · AgenticTransformation · Training
 
 ## Flashback on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Flashback is published on APIs.io rather than in this re
 
 ### APIs (2)
 
-- [Flashgate API](https://apis.io/apis/flashback/flashgate-api/) — Unified API for managing cloud storage across major providers and decentralized services. Provides bucket provisioning, repository management, monitoring,…
+- [Flashgate Platform API](https://apis.io/apis/flashback/flashgate-platform-api/) — API for Flashgate platform operations, documented at Flashback docs. Production base URL is https://backend.flashback.tech.
 - [Flashback API](https://apis.io/apis/flashback/flashback-api/) — Flashback API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
 
 ### Published properties
@@ -85,8 +85,8 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 The data models the API reads and writes.
 
-- [GetSupportReferencePlatformApiReferenceMdResponse](https://apis.io/schemas/flashback/flashback-get-support-reference-platform-api-reference-md-response/)
 - [GetV2StatsAiBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-ai-breakdown-by-response/)
+- [GetV2StatsAiResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-ai-response/)
 - [GetV2StatsCreditsBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-credits-breakdown-by-response/)
 - [GetV2StatsPoliciesBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-policies-breakdown-by-response/)
 - [GetV2StatsStorageBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-storage-breakdown-by-response/)
@@ -128,15 +128,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.2** — developing · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 44.5** — developing · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.3 |
+| Discoverability | 67.9 |
 | Contract quality | 62.1 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 40.5 |
+| Developer ergonomics | 33.3 |
 | Access clarity | 31.5 |
 
 **Agent readiness 22.6** — agent-aware
@@ -170,7 +170,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flashback/](https://apis.io/providers/flashback/).
 
