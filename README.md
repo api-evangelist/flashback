@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flashback is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Flashback is an AI‑enabled transformation partner that helps organisations redesign fragmented workflows into agent‑operated, human‑supervised systems. Their services focus on turning AI agents into operating leverage, offering consulting, implementation, and ongoing support to embed intelligent agents across business processes. The company emphasizes responsible AI, human oversight, and scalable infrastructure to enable continuous improvement and reuse of agent‑based solutions.
+
+**Areas:** Consulting · Training · Development · AI agents · Cloud services · Business intelligence
+
+## Flashback on APIs.io
+
+Everything profiled for Flashback is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flashback/](https://apis.io/providers/flashback/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Flashgate API](https://apis.io/apis/flashback/flashgate-api/) — Unified API for managing cloud storage across major providers and decentralized services. Provides bucket provisioning, repository management, monitoring,…
+- [Flashback API](https://apis.io/apis/flashback/flashback-api/) — Flashback API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetSupportReferencePlatformApiReferenceMdResponse](https://apis.io/schemas/flashback/flashback-get-support-reference-platform-api-reference-md-response/)
+- [GetV2StatsAiBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-ai-breakdown-by-response/)
+- [GetV2StatsCreditsBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-credits-breakdown-by-response/)
+- [GetV2StatsPoliciesBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-policies-breakdown-by-response/)
+- [GetV2StatsStorageBreakdownByResponse](https://apis.io/schemas/flashback/flashback-get-v2-stats-storage-breakdown-by-response/)
+- [PostConversationResponse](https://apis.io/schemas/flashback/flashback-post-conversation-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Flashback Context](https://apis.io/jsonld/flashback/flashback-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Flashback API Rules](https://apis.io/rules/flashback/flashback-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Flashback Authentication](https://apis.io/security/flashback/flashback-authentication/)
+- [Flashback Domain Security](https://apis.io/security/flashback/flashback-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Flashback Plans Pricing](https://apis.io/plans/flashback/flashback-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.flashback.tech/)
+- [Documentation](https://docs.flashback.tech/)
+- [Getting started](https://docs.flashback.tech/getting-started/prerequisites)
+- [Privacy policy](https://www.flashback.tech/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 45.2** — developing · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 31.5 |
+
+**Agent readiness 22.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flashback/](https://apis.io/providers/flashback/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Flashback: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/flashback/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
